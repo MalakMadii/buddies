@@ -1,0 +1,25 @@
+.About {
+	background: #d1a87e;
+	display: flex;
+	padding-top: 50px;
+
+	.map {
+		width: 50%;
+		padding-left: 80px;
+	}
+
+	.head {
+		width: 80%;
+		align-items: left;
+		justify-content: left;
+		text-align: left;
+	}
+
+	.info {
+		gap: 15px;
+		margin-left: 50px;
+		display: flex;
+		flex-direction: column;
+		margin-top: 30px;
+	}
+}

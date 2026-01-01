@@ -1,0 +1,27 @@
+.FeatureItem {
+	margin-top: 100px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	text-align: center;
+	gap: 15px;
+
+	.icon {
+		background: #f2d4b6;
+		border-radius: 50%;
+		aspect-ratio: 1;
+		width: 60%;
+		padding: 20px;
+		box-shadow: 0 6px 8px rgb(0 0 0/50%);
+	}
+
+	.name {
+		justify-content: center;
+		text-align: center;
+		align-items: center;
+		width: 70%;
+		font-weight: 800;
+		font-size: 25px;
+	}
+}

@@ -1,0 +1,30 @@
+.Follow {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	align-items: end;
+	justify-content: end;
+
+	.image {
+		position: relative;
+		width: 100%;
+		height: 100%;
+	}
+
+	.info {
+		position: absolute;
+		padding: 0px 150px 300px 0;
+		display: grid;
+		text-align: left;
+		width: 45%;
+	}
+
+	.head {
+		text-shadow: 0 6px 8px rgb(0 0 0/30%);
+	}
+
+	.subtitle {
+		color: white;
+		font-size: 35px;
+	}
+}

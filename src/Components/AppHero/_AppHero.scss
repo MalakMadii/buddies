@@ -1,0 +1,38 @@
+.AppHero {
+	display: flex;
+	background: #d1a87e;
+	justify-content: left;
+	align-items: center;
+	text-align: left;
+
+	.image {
+		width: 50%;
+		padding: 60px;
+		margin-bottom: -60px;
+	}
+
+	.all {
+		margin-left: -70px;
+		margin-top: -60px;
+	}
+
+	.Title {
+		width: 75%;
+	}
+
+	.Description {
+		font-size: 22px;
+		width: 70%;
+		margin-bottom: 15px;
+	}
+
+	.holder {
+		display: flex;
+		gap: 10px;
+	}
+
+	.phone {
+		width: 25%;
+		height: 25%;
+	}
+}

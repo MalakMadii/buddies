@@ -1,0 +1,54 @@
+.Footer {
+	display: flex;
+	font-size: 20px;
+	justify-content: space-between;
+	padding-top: 20px;
+	position: relative;
+	z-index: 3;
+	color: white;
+	background: black;
+	padding: 0 80px;
+	padding-top: 35px;
+	padding-bottom: 35px;
+	align-items: center;
+
+	.logo {
+		width: 15%;
+		height: 90%;
+	}
+	.icons {
+		display: flex;
+		gap: 10px;
+	}
+
+	.mssg {
+		text-align: end;
+		width: 10%;
+		height: 90%;
+	}
+
+	.list {
+		text-decoration: underline;
+		align-items: left;
+		justify-content: left;
+		text-align: left;
+	}
+
+	.menu-1 {
+		display: flex;
+		flex-direction: column;
+		gap: 15px;
+	}
+
+	.menu-2 {
+		display: flex;
+		flex-direction: column;
+		gap: 15px;
+	}
+
+	.social-media {
+		display: flex;
+		flex-direction: column;
+		gap: 15px;
+	}
+}

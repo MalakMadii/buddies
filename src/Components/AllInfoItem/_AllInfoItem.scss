@@ -1,0 +1,38 @@
+.AllInfoItem {
+	display: grid;
+	gap: 20px;
+	grid-template-columns: 2fr 3fr;
+	margin: auto;
+	justify-content: center;
+	align-items: center;
+	text-align: center;
+	justify-items: center;
+	padding: 20px 80px;
+
+	.Title {
+		color: black;
+		text-shadow: none;
+		width: 81%;
+	}
+
+	.holder {
+		justify-content: left;
+		align-items: center;
+		text-align: left;
+	}
+
+	.Description {
+		width: 76%;
+	}
+	.image {
+		aspect-ratio: 1;
+		width: 200px;
+	}
+	.img {
+		width: 100%;
+		height: 100%;
+	}
+}
+.AllInfoItem:nth-child(even) {
+	background: #f2d4b6;
+}

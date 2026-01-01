@@ -1,0 +1,29 @@
+.CollarHero {
+	position: relative;
+	justify-content: center;
+	text-align: center;
+	align-items: center;
+	display: flex;
+	flex-direction: column;
+
+	.image {
+		position: relative;
+		width: 100%;
+		height: 100%;
+	}
+	.holder {
+		position: absolute;
+		display: grid;
+		gap: 40px;
+	}
+	.Title {
+		width: 360px;
+	}
+	.icon {
+		display: grid;
+		justify-content: center;
+	}
+	.img {
+		width: 40px;
+	}
+}

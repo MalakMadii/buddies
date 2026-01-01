@@ -1,0 +1,23 @@
+.AboutItem {
+	justify-content: left;
+	text-align: left;
+	align-items: center;
+	width: 73.5%;
+	gap: 15px;
+	padding-top: 15px;
+
+	.img-name {
+		display: flex;
+		gap: 15px;
+	}
+
+	.name {
+		font-weight: 800;
+		font-size: 25px;
+		color: black;
+	}
+
+	.icon {
+		width: 7%;
+	}
+}

@@ -1,0 +1,115 @@
+.AppSubscription {
+	background: #d1a87e;
+
+	.Title {
+		text-shadow: none;
+	}
+
+	.Description {
+		width: 40%;
+	}
+
+	.head {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		padding-bottom: 20px;
+		padding-top: 60px;
+	}
+
+	.icon {
+		color: #32bf00;
+	}
+
+	.title {
+		font-size: 25px;
+		font-weight: 750;
+	}
+
+	.text {
+		font-size: 20px;
+		margin-bottom: 20px;
+	}
+
+	.price {
+		font-size: 30px;
+		font-weight: 750;
+	}
+
+	.list {
+		display: flex;
+		gap: 10px;
+		align-items: center;
+		justify-content: left;
+		text-align: center;
+		font-size: 25px;
+	}
+
+	.holder {
+		display: flex;
+		gap: 20px;
+		justify-content: center;
+		text-align: center;
+		align-items: center;
+		padding-bottom: 60px;
+	}
+	.card {
+		background: white;
+		border-radius: 3%;
+		box-shadow: 0 6px 8px rgb(0 0 0 /50%);
+		aspect-ratio: 1;
+		width: 35%;
+	}
+
+	.button {
+		padding: 15px 150px;
+		background: #e52229;
+		border: 3px solid black;
+		font-size: 20px;
+	}
+
+	.button-1 {
+		margin-top: 170px;
+	}
+
+	.button-2 {
+		margin-top: 60px;
+	}
+
+	// .box {
+	// 	display: flex;
+	// 	gap: 40px;
+	// 	justify-content: space-between;
+	// 	text-align: center;
+	// 	align-items: center;
+	// 	font-size: 17px;
+
+	// 	border: 2px solid black;
+	// }
+	.box {
+		border: 1px solid black;
+		border-radius: 10px;
+		display: grid;
+		grid-template-columns: repeat(4, 1fr);
+		font-size: 20px;
+		margin-bottom: 20px;
+		.num-1 {
+			&.active {
+				background-color: $colorLightBrown;
+				border-radius: 10px 0px 0px 10px;
+			}
+			&:hover {
+				color: black;
+			}
+		}
+		.num {
+			&:hover {
+				background-color: $colorLightBrown;
+				color: black;
+			}
+		}
+	}
+	.num {
+		border-left: 2px solid black;
+	}
+}
